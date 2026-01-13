@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RDP & SMTP Tools</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="refresh" content="2;url=https://wa.me/2348142993682?text=Hello%2C%20I%20want%20to%20buy%20RDP%20and%20SMTP%20tools.%20Instant%20delivery%20and%2024%2F7%20support.%20Price%20based%20on%20order.">
+<style>
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#0d0d0d;
+color:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+}
+.card{
+background:#121212;
+padding:35px;
+border-radius:14px;
+max-width:420px;
+box-shadow:0 15px 35px rgba(0,0,0,.5);
+}
+.logo{
+width:80px;
+height:80px;
+border-radius:50%;
+background:#25D366;
+margin:0 auto 15px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:32px;
+font-weight:bold;
+color:#0d0d0d;
+}
+h1{
+color:#25D366;
+margin-bottom:10px;
+}
+.badges span{
+display:inline-block;
+margin:5px;
+padding:6px 12px;
+border-radius:20px;
+background:#1b1b1b;
+font-size:13px;
+}
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 28px;
+background:#25D366;
+color:#0d0d0d;
+font-weight:bold;
+border-radius:8px;
+text-decoration:none;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="logo">RS</div>
+<h1>RDP & SMTP Tools</h1>
+<p>Professional Tool Seller</p>
+<div class="badges">
+<span>⚡ Instant Delivery</span>
+<span>🕒 24/7 Support</span>
+</div>
+<p><strong>Price:</strong> Based on order</p>
+<a class="btn" href="https://wa.me/2348142993682?text=Hello%2C%20I%20want%20to%20buy%20RDP%20and%20SMTP%20tools.%20Instant%20delivery%20and%2024%2F7%20support.%20Price%20based%20on%20order.">
+Order on WhatsApp
+</a>
+</div>
+</body>
+</html>
